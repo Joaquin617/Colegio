@@ -1,0 +1,148 @@
+PARTS LIST
+
+LM 386            Dip 8           1
+LM 386            Dip 8           2
+33nf              CAPACITOR CERAMICO 10NF 0805C1
+33nf              CAPACITOR CERAMICO 10NF 0805C2
+33nf              CAPACITOR CERAMICO 10NF 0805C3
+33nf              CAPACITOR CERAMICO 10NF 0805C4
+33nf              CAPACITOR CERAMICO 10NF 0805C5
+33nf              CAPACITOR CERAMICO 10NF 0805C6
+390pf             Capacitor ceramico 10nfC7
+33nf              CAPACITOR CERAMICO 10NF 0805C8
+390pf             Capacitor ceramico 10nfC9
+390pf             CAPACITOR CERAMICO 10NF 0805C10
+390pf             CAPACITOR CERAMICO 10NF 0805C11
+33nf              CAPACITOR CERAMICO 10NF 0805C12
+10uf/25v          Capacitor electrolitico 47uf/25vC13
+33nf              CAPACITOR CERAMICO 10NF 0805C14
+1uF               Capacitor ceramico 100nfC15
+220uf/25v         Capacitor electrolitico 8mmC16
+100uf/25v         Capacitor electrolitico 6.25mmC17
+1uF               Capacitor ceramico 100nfC18
+100nf             CAPACITOR CERAMICO 10NF 0805C19
+10uf/25v          Capacitor electrolitico 10uf 16v 0805C20
+100pf             Capacitor ceramico 100nfC21
+390pf             Capacitor ceramico 10nfC22
+1uF               CAPACITOR CERAMICO 10NF 0805C23
+47nF              Capacitor ceramico 100nfC24
+1uF               CAPACITOR CERAMICO 10NF 0805C25
+10uf/25v          Capacitor electrolitico 10uf 16v 0805C26
+100uf/25v         Capacitor electrolitico 6.25mmC27
+1uF               CAPACITOR CERAMICO 10NF 0805C28
+100nf             CAPACITOR CERAMICO 10NF 0805C29
+47nF              Capacitor ceramico 100nfC30
+15-220pf          Capacitor variableCv1
+1N4148            diodo           D1
+1N60              diodo           D2
+100uH                             L1
+100uH                             L2
+100uH                             L3
+Antena 1          Pin de fusilera P1
+Parlante                          P2
+Microfono                         P3
+DPDT              Pulsador DPDT   Pul1
+BC547             Transistor BC337Q1
+BC547             Transistor BC337Q2
+BC547             Transistor BC337Q3
+33Kohms           Resistencia generalR1
+33Kohms           Resistencia generalR2
+1.2kohms          Resistencia 12mmR3
+1kohm             Resistencia smd 0805R4
+33Kohms           Resistencia generalR5
+2.2Kohms          Resistencia generalR6
+100Kohm           Resistencia generalR7
+560 ohms          Resistencia generalR8
+3.9kohms          Resistencia smd 0805R9
+1kohm             Resistencia smd 0805R10
+12Kohms           Resistencia generalR11
+10kohms           Resistencia generalR12
+560 ohms          Resistencia generalR13
+560 ohms          Resistencia generalR14
+12Kohms           Resistencia generalR15
+1.2kohms          Resistencia 12mmR16
+10kohms           Resistencia generalR17
+12Kohms           Resistencia generalR18
+22 ohms           Resistencia 12mmR19
+10 ohms           Resistencia generalR20
+SPDT              Pulsador SPDT   S1
+EOS
+NET LIST
+
+NODENAME +9V              $
+    S1         3
+NODENAME +9V - RX         $
+    1          6  C17        2  C19        2  Pul1       1
+NODENAME +9V - TX         $
+    2          6  C5         2  C6         2  C27        2  Pul1       3  Q1         C  R2         2  R6         2
+NODENAME GND              $
+    1          2  1          4  2          2  2          4  C5         1  C9         1  C11        1  C13        1  C14        1  C17        1  C18        1  C19        1  C22        1  C24        2  C27        1  C28        1  C29        1  C30        1  Cv1        1  L1         1  L3         1  P2         2  P3         1  R7         1  R8         1  R9         1  R11        1  R12        1  R13        1  R15        1  R16        1  R18        1
+NODENAME Net1-1           $
+    1          1  C20        2
+NODENAME Net1-3           $
+    1          3  C15        2
+NODENAME Net1-5           $
+    1          5  C16        2  R19        1
+NODENAME Net1-7           $
+    1          7  C18        2
+NODENAME Net1-8           $
+    1          8  C20        1
+NODENAME Net2-1           $
+    2          1  C26        2
+NODENAME Net2-3           $
+    2          3  C23        2
+NODENAME Net2-5           $
+    2          5  C25        1  R20        2
+NODENAME Net2-7           $
+    2          7  C28        2
+NODENAME Net2-8           $
+    2          8  C26        1
+NODENAME NetC1-2          $
+    C1         2  Q1         B  R1         1  R7         2
+NODENAME NetC2-2          $
+    C2         2  Q2         C  R3         1
+NODENAME NetC3-1          $
+    C3         1  Q1         E  R8         2
+NODENAME NetC3-2          $
+    C3         2  R4         1
+NODENAME NetC4-1          $
+    C4         1  C7         2  D1         2  L1         2  R11        2
+NODENAME NetC4-2          $
+    C4         2  Q2         B  R2         1  R12        2
+NODENAME NetC7-1          $
+    C7         1  C9         2
+NODENAME NetC8-1          $
+    C8         1  Q3         C  R6         1
+NODENAME NetC8-2          $
+    C8         2  C10        2  L2         1
+NODENAME NetC12-1         $
+    C12        1  Q3         B  R5         1  R15        2
+NODENAME NetC13-2         $
+    C13        2  C14        2  R14        2
+NODENAME NetC15-1         $
+    C15        1  C22        2  R18        2
+NODENAME NetC16-1         $
+    C16        1  P2         1
+NODENAME NetC23-1         $
+    C23        1  P3         2  R17        1
+NODENAME NetC24-1         $
+    C24        1  R19        2
+NODENAME NetC30-2         $
+    C30        2  R20        1
+NODENAME NetD1-1          $
+    D1         1  R9         2  R10        2
+NODENAME NetP1-1          $
+    P1         1  Pul1       5
+NODENAME NetPul1-2        $
+    Pul1       2  S1         2
+NODENAME NetQ2_E          $
+    Q2         E  R13        2
+NODENAME NetQ3_E          $
+    Q3         E  R16        2
+NODENAME Retro-1          $
+    C11        2  C12        2  L2         2
+NODENAME Retro-2          $
+    C25        2  R10        1
+NODENAME Retro-3          $
+    C21        2  Cv1        2  D2         1  L3         2  Pul1       4
+EOS
