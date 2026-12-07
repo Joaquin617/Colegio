@@ -1,0 +1,9 @@
+Added Component: Designator=SMA1(Conector SMA 25 ohms)
+Added Pin To Net: NetName=NetSMA1_1 Pin=SMA1-1
+Added Net: Name=NetSMA1_1
+Added Pin To Net: NetName=NetSMA1_G1 Pin=SMA1-G1
+Added Pin To Net: NetName=NetSMA1_G1 Pin=SMA1-G2
+Added Pin To Net: NetName=NetSMA1_G1 Pin=SMA1-G3
+Added Pin To Net: NetName=NetSMA1_G1 Pin=SMA1-G4
+Added Net: Name=NetSMA1_G1
+Added Class: Name=Sheet1
